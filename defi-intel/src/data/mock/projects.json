@@ -1,0 +1,197 @@
+{
+  "airdrops": [
+    {
+      "name": "Hyperliquid",
+      "symbol": "HYPE",
+      "description": "DEX perpétua com orderbook on-chain",
+      "totalPoints": 1000000000,
+      "airdropPercentage": 10,
+      "fdvPessimistic": 500000000,
+      "fdvBase": 1500000000,
+      "fdvOptimistic": 5000000000,
+      "myPoints": 50000,
+      "capitalInvested": 10000,
+      "strategy": "Volume trading + LP provision",
+      "daysActive": 60
+    },
+    {
+      "name": "Backpack",
+      "symbol": "PACK",
+      "description": "Exchange com wallet integrada (Solana)",
+      "totalPoints": 500000000,
+      "airdropPercentage": 8,
+      "fdvPessimistic": 200000000,
+      "fdvBase": 500000000,
+      "fdvOptimistic": 1000000000,
+      "myPoints": 25000,
+      "capitalInvested": 5000,
+      "strategy": "Trading volume + staking",
+      "daysActive": 45
+    },
+    {
+      "name": "Lighter",
+      "symbol": "LIGHT",
+      "description": "DEX híbrida (orderbook + AMM)",
+      "totalPoints": 300000000,
+      "airdropPercentage": 12,
+      "fdvPessimistic": 100000000,
+      "fdvBase": 300000000,
+      "fdvOptimistic": 800000000,
+      "myPoints": 15000,
+      "capitalInvested": 3000,
+      "strategy": "LP provision + trading",
+      "daysActive": 30
+    }
+  ],
+  "tokens": [
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "purpose": "Collateral principal, lending loops"
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "purpose": "Arbitragem cross-chain"
+    },
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "purpose": "Arbitragem triangular"
+    },
+    {
+      "symbol": "HYPE",
+      "name": "Hyperliquid",
+      "purpose": "Airdrop farming"
+    },
+    {
+      "symbol": "XRP",
+      "name": "Ripple",
+      "purpose": "Arbitragem CEX-DEX"
+    },
+    {
+      "symbol": "ENA",
+      "name": "Ethena",
+      "purpose": "Delta neutral farming"
+    },
+    {
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "purpose": "Lending collateral"
+    },
+    {
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "purpose": "Memecoin arbitrage"
+    },
+    {
+      "symbol": "BNB",
+      "name": "Binance Coin",
+      "purpose": "Fee reduction, staking"
+    },
+    {
+      "symbol": "ASTER",
+      "name": "Asterizm",
+      "purpose": "Airdrop farming"
+    },
+    {
+      "symbol": "XPL",
+      "name": "Unknown",
+      "purpose": "User portfolio token"
+    }
+  ],
+  "protocols": {
+    "lending": [
+      {
+        "name": "Morpho",
+        "chain": "Ethereum",
+        "hasAutoRepay": true,
+        "maxLTV": 0.75,
+        "features": ["Auto-repay", "Optimized rates", "P2P matching"]
+      },
+      {
+        "name": "Aave V3",
+        "chain": "Multi-chain",
+        "hasAutoRepay": false,
+        "maxLTV": 0.80,
+        "features": ["E-mode", "Isolation mode", "Portal"]
+      },
+      {
+        "name": "Compound V3",
+        "chain": "Ethereum",
+        "hasAutoRepay": true,
+        "maxLTV": 0.70,
+        "features": ["Simple interface", "COMP rewards"]
+      },
+      {
+        "name": "Euler",
+        "chain": "Ethereum",
+        "hasAutoRepay": true,
+        "maxLTV": 0.80,
+        "features": ["Reactive interest rates", "MEV resistance"]
+      }
+    ],
+    "dex": [
+      {
+        "name": "Uniswap V3",
+        "chain": "Multi-chain",
+        "type": "AMM",
+        "fee": 0.003
+      },
+      {
+        "name": "Hyperliquid",
+        "chain": "Hyperliquid L1",
+        "type": "Orderbook",
+        "fee": 0.0002
+      },
+      {
+        "name": "Curve",
+        "chain": "Multi-chain",
+        "type": "Stableswap",
+        "fee": 0.0004
+      }
+    ],
+    "ytpt": [
+      {
+        "name": "Pendle",
+        "chain": "Multi-chain",
+        "assets": ["stETH", "GLP", "sDAI", "sUSDE"]
+      }
+    ]
+  },
+  "markets": {
+    "ytpt": [
+      {
+        "underlying": "stETH",
+        "underlyingPrice": 2000,
+        "ytPrice": 80,
+        "ptPrice": 1900,
+        "maturityDate": "2025-06-30",
+        "expectedYield": 4.5,
+        "pointsRate": 0.001
+      },
+      {
+        "underlying": "GLP",
+        "underlyingPrice": 1.05,
+        "ytPrice": 0.15,
+        "ptPrice": 0.88,
+        "maturityDate": "2025-03-31",
+        "expectedYield": 18,
+        "pointsRate": 0.002
+      }
+    ]
+  },
+  "userProfile": {
+    "capital": 1500000,
+    "riskTolerance": "MEDIUM",
+    "programmingLevel": "2-3/10",
+    "tradingExperience": "EXPERT",
+    "preferredChains": ["Ethereum", "Arbitrum", "Solana"],
+    "goals": [
+      "Maximizar airdrops",
+      "Farm pontos de protocolo",
+      "Arbitragem de baixo risco",
+      "Lending loops para multiplicar exposure"
+    ]
+  }
+}
